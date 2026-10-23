@@ -285,7 +285,7 @@ function renderCard(d) {
     <p class="muted">${esc(SEASONS[CURRENT_SEASON].label)}. Tap a clause for its words.</p>`;
   $('#cardsel').onchange = ev => { cardSel = ev.target.value; renderCard(d); };
   const u = $('#usegame'); if (u) u.onclick = () => {
-    events = [{ type: 'SETUP', season: CURRENT_SEASON, format: game.format, grade: game.grade, start: c.row.start, day: 1, drinks: true }];
+    events = [{ type: 'SETUP', season: CURRENT_SEASON, format: game.format, grade: game.grade, start: c.row.start, day: game.day ?? 1, drinks: true }];
     view = 'status'; save(); };
 }
 
