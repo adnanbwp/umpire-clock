@@ -6,24 +6,53 @@ export const GAMES = [
   // 2026-10-04 Banyule v Olympic Fillies (women's Div 2 R1) removed: played, report approved 5 Oct.
   // 2026-10-10 Strathewen v Fiji (Quick Shield R2) removed: played, Umpires Match Report submitted in OfficialsHQ 10 Oct.
   // 2026-10-11 Laurimar v North Eltham Wanderers (women's Div 2 R2) removed: played 11 Oct.
-  // 2026-10-17 Northern Socials v Fairfield (Kelly R3, day 1) replaced by its day 2 below.
+  // 2026-10-17 Northern Socials v Fairfield (Kelly R3, day 1) replaced by its day 2, 24 Oct; day 2 removed: past.
   // 2026-10-18 South Morang Lions v Heidelberg (women's Div 2 R3) removed: date passed.
-  // Day 1 (per the umpire, 17 Oct): Fairfield 281 declared at 55 overs; Northern Socials 6/47 off 15 at stumps,
-  // 70 bowled in the day. Entitlement 70 + 15 unused day-1 overs = 85 (3.16.6); 15 batted, 70 left = the day cap (3.16.2.2.3).
-  // No forecast snapshot: Open-Meteo is not reachable from where this week's card was built, and the
-  // outlooks found disagree on showers. weather is omitted, so the card shows no forecast tiles.
+  // R7 / women's R9 allocations, OfficialsHQ emails 23 and 24 Nov. Formats from PlayHQ (kb/nmca-fixtures-2026-27-all-grades.md).
+  // Weather: Open-Meteo best-match at approximate suburb coordinates (Fairfield, Wattle Glen), not PlayHQ's.
   {
-    date: '2026-10-24', day: 2, format: 'twoday', grade: 'quick', gradeName: 'Jack Kelly Shield', round: 3,
-    home: 'Northern Socials 1st XI', away: 'Fairfield 1st XI',
-    venue: 'W Ruthven VC Reserve, Donald St, Preston', ground: 'W Ruthven VC Reserve',
+    date: '2026-11-28', format: 'twoday', grade: 'quick', gradeName: 'Jack Kelly Shield', round: 7,
+    home: 'Fairfield 1st XI', away: 'Royal Park Reds 3rd XI',
+    venue: 'Fairfield Park, Yarra Bend Rd, Fairfield', ground: 'Fairfield Park',
     fee: '$180 a day (not yet approved)',
+    weather: {
+      asOf: 'Fri 27 Nov', icon: '🌦️', summary: 'Showers likely all afternoon, gusty. Mild', temp: '22–23°', rain: '70–88%', gusts: '40–50', uv: '1→6',
+      hours: [['12 pm', 22, 88, 40], ['1 pm', 22, 78, 47], ['2 pm', 23, 71, 42], ['3 pm', 23, 70, 44], ['4 pm', 23, 73, 50], ['5 pm', 22, 73, 50]],
+      bom: 'https://www.bom.gov.au/places/vic/fairfield/',
+    },
     alerts: [
-      { icon: '2️⃣', text: 'Day 2. Fairfield 281 dec (55 ov); Northern Socials 6/47 (15 ov). Northern Socials have up to 70 overs today: 85 entitlement less 15 batted (3.16.6), and 70 is the day cap (3.16.2.2.3). Tell both captains at the start', level: 'warn' },
-      { icon: '🏏', text: 'Northern Socials need 282 to win the first innings, 281 ties it. If they get the 70 overs and fall short, they lose the first innings (3.16.2.2.4). If time is lost, the day quota drops at 1 over per 3.5 min (3.16.2.2.2)', level: 'warn' },
-      { icon: '↩️', text: 'Follow-on: Fairfield may enforce it if they lead by 100 or more, i.e. Northern Socials all out for 181 or fewer (3.16.9). The 70-over day cap covers both innings', level: 'info' },
-      { icon: '🔴', text: 'New ball: the fielding captain may take one at the start of any second innings (3.2.7). Fairfield bowl today and must have the balls; if not, play on with a substitute ball and report to the GM (3.2.6)', level: 'info' },
-      { icon: '🌦️', text: 'No forecast snapshot this week. Outlooks disagree on Saturday showers: check BoM Preston before you leave. Weather has play off at 5.00 pm = day ends (3.16.2.2.5)', level: 'warn' },
-      { icon: '🗳️', text: 'Kelly is a Shield grade: medal votes on the NMCA website form after today, by 12 pm Sun 25 Oct (2025-26 reg 2.22.3)', level: 'info' },
+      { icon: '2️⃣', text: 'Two-day, day 1. Day 2 is Sat 5 Dec, also allocated to you', level: 'info' },
+      { icon: '🌧️', text: 'Showers forecast from the start: log every minute lost for the over reduction', level: 'warn' },
+    ],
+  },
+  {
+    date: '2026-11-29', format: 'wod', grade: 'women', gradeName: 'Div 1 · Lorraine Ireland Shield', round: 9,
+    home: 'North Eltham Wanderers 1st XI', away: 'North Balwyn Bulls 1st XI',
+    venue: 'Wattle Glen Park War Memorial Park, 137 Wilson Rd, Wattle Glen', ground: 'Wattle Glen Park War Memorial Park',
+    fee: '$140 from each club, per Potts 24 Nov',
+    weather: {
+      asOf: 'Fri 27 Nov', icon: '🌧️', summary: 'Cool with showers likely through the morning. Gusty from 10 am', temp: '15–18°', rain: '62–82%', gusts: '33–45', uv: '3→6',
+      hours: [['9 am', 15, 62, 33], ['10 am', 16, 75, 38], ['11 am', 17, 82, 38], ['12 pm', 18, 81, 43], ['1 pm', 17, 75, 45]],
+      bom: 'https://www.bom.gov.au/places/vic/wattle-glen/',
+    },
+    alerts: [
+      { icon: '👥', text: 'Two-umpire trial: both of you are in charge, not a traineeship (Potts 24 Nov). He may re-assign you if others pull out', level: 'warn' },
+      { icon: '🌧️', text: 'Wet morning: one over off per 7 minutes lost (5.15.2.1); 15 overs is a game; not started by 11 am = abandoned, a draw (5.15.2.4)', level: 'warn' },
+    ],
+  },
+  {
+    date: '2026-12-05', day: 2, format: 'twoday', grade: 'quick', gradeName: 'Jack Kelly Shield', round: 7,
+    home: 'Fairfield 1st XI', away: 'Royal Park Reds 3rd XI',
+    venue: 'Fairfield Park, Yarra Bend Rd, Fairfield', ground: 'Fairfield Park',
+    fee: '$180 a day (not yet approved)',
+    weather: {
+      asOf: 'Fri 27 Nov (8 days out, low confidence)', icon: '⛅', summary: 'Dry and cool, partly cloudy. Breezy', temp: '17–18°', rain: '7–8%', gusts: '29–31', uv: '9',
+      hours: [['12 pm', 17, 7, 29], ['1 pm', 17, 7, 30], ['2 pm', 18, 7, 30], ['3 pm', 18, 7, 30], ['4 pm', 17, 8, 31], ['5 pm', 17, 8, 31]],
+      bom: 'https://www.bom.gov.au/places/vic/fairfield/',
+    },
+    alerts: [
+      { icon: '2️⃣', text: 'Two-day, day 2. Day 1 was Sat 28 Nov', level: 'info' },
+      { icon: '🧴', text: 'UV 9 forecast: sunscreen and hat even though it is cool', level: 'info' },
     ],
   },
 ];
