@@ -27,6 +27,21 @@ export const GAMES = [
       { icon: '🧴', text: 'UV 9 forecast: sunscreen and hat', level: 'info' },
     ],
   },
+  {
+    date: '2026-12-06', format: 'wt20', grade: 'women', gradeName: 'Div 2 · Lenore Smith Shield', round: 10,
+    home: 'Pascoe Vale Central', away: 'Cameronettes',
+    venue: 'Oak Park, Edgecombe St, Oak Park', ground: 'South Oval',
+    fee: '$100 (last season\'s T20 rate, not yet approved)',
+    weather: {
+      asOf: 'Sat 5 Dec', icon: '☀️', summary: 'Dry and heating up fast. Gusty by noon', temp: '24–31°', rain: '0%', gusts: '22–33', uv: '3→8',
+      hours: [['9 am', 24, 0, 22], ['10 am', 27, 0, 26], ['11 am', 29, 0, 27], ['12 pm', 31, 0, 33]],
+      bom: 'https://www.bom.gov.au/places/vic/oak-park/',
+    },
+    alerts: [
+      { icon: '🏏', text: 'T20 per the PlayHQ fixture, not 30 overs: batters retire at 35 in Lenore Smith (5.14.11); batting side supplies square leg (5.14.13)', level: 'warn' },
+      { icon: '🥵', text: 'Hot by the finish (~29° at 11 am): drinks and shade at breaks; UV 8 by noon', level: 'info' },
+    ],
+  },
 ];
 
 // Today's game, else the next one, else the most recent. `today` is 'YYYY-MM-DD'.
