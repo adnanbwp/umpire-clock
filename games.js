@@ -14,20 +14,20 @@ export const GAMES = [
   // 2026-11-29 North Eltham v North Balwyn (women's Div 1 R9) removed: abandoned for rain.
   // 2026-12-06 Pascoe Vale Central v Cameronettes (women's Div 2 R10) removed: played.
   // Quick R8 / women's Div 1 R11 allocations, OfficialsHQ emails 8 and 9 Dec. Formats from PlayHQ (kb/nmca-fixtures-2026-27-all-grades.md).
-  // Weather: Open-Meteo best-match at approximate suburb coordinates (Lalor, Thornbury), not PlayHQ's.
+  // Weather: Open-Meteo best-match hours at approximate suburb coordinates (Lalor, Thornbury), not PlayHQ's; BOM day forecasts issued Fri 11 Dec 9.49 am.
   {
     date: '2026-12-12', format: 'oneday', grade: 'quick', gradeName: 'Jack Quick Shield', round: 8,
     home: 'Lalor Warriors 2nd XI', away: 'Reservoir Cobras 1st XI',
     venue: 'Lalor Reserve, Gordon St, Lalor', ground: 'Lalor Reserve',
     fee: '$180 (not yet approved)',
     weather: {
-      asOf: 'Wed 9 Dec (3 days out)', icon: '☀️', summary: 'Hot, dry and gusty all afternoon', temp: '31–34°', rain: '0%', gusts: '34–36', uv: '9',
-      hours: [['12 pm', 31, 0, 36], ['1 pm', 31, 0, 35], ['2 pm', 33, 0, 34], ['3 pm', 34, 0, 35], ['4 pm', 34, 0, 35], ['5 pm', 34, 0, 35]],
+      asOf: 'Fri 11 Dec (1 day out)', icon: '☀️', summary: 'Hot, dry and gusty. BOM max 37° at Watsonia, 36° at Tullamarine', temp: '30–37°', rain: '0–5%', gusts: '37–47', uv: '9+',
+      hours: [['12 pm', 30, 0, 37], ['1 pm', 31, 0, 43], ['2 pm', 32, 0, 45], ['3 pm', 33, 0, 47], ['4 pm', 34, 0, 46], ['5 pm', 35, 0, 40]],
       bom: 'https://www.bom.gov.au/places/vic/lalor/',
     },
     alerts: [
-      { icon: '🥵', text: 'Hot (~34° by 3 pm): drinks and shade at breaks. Senior heat stop is 38° at Viewbank (3.23.2)', level: 'warn' },
-      { icon: '🧴', text: 'UV 9 forecast: sunscreen and hat', level: 'info' },
+      { icon: '🥵', text: 'BOM says 37° at Watsonia, 1° under the 38° heat rule (3.23.2). GM could call it off before play, or stop it for 20 min if Viewbank hits 38°', level: 'warn' },
+      { icon: '🧴', text: 'UV 9 or higher: sunscreen and hat', level: 'info' },
     ],
   },
   {
@@ -36,13 +36,13 @@ export const GAMES = [
     venue: 'Hayes Park, Flinders St, Thornbury', ground: 'Oval #1 West',
     fee: '$100 (last season\'s T20 rate, not yet approved)',
     weather: {
-      asOf: 'Wed 9 Dec (4 days out)', icon: '☀️', summary: 'Very hot by late morning, gusty. Small storm chance at noon', temp: '29–34°', rain: '1–8%', gusts: '29–40', uv: '3→8',
-      hours: [['9 am', 29, 1, 29], ['10 am', 31, 2, 36], ['11 am', 33, 4, 40], ['12 pm', 34, 8, 40]],
+      asOf: 'Fri 11 Dec (2 days out)', icon: '🌦️', summary: 'Warm and cloudy, light shower possible late morning. Storm chance after play', temp: '26–29°', rain: '5–28%', gusts: '20–34', uv: '3→5',
+      hours: [['9 am', 26, 5, 31], ['10 am', 27, 12, 24], ['11 am', 26, 20, 34], ['12 pm', 29, 28, 20]],
       bom: 'https://www.bom.gov.au/places/vic/thornbury/',
     },
     alerts: [
       { icon: '🏏', text: 'Div 1: batters retire at 50, not 35 (5.14.11); batting side supplies square leg (5.14.13)', level: 'warn' },
-      { icon: '🥵', text: '~33° by 11 am, near the women\'s 36° heat stop at Viewbank (5.13.2); a 36° forecast 24 hours out puts the match under review', level: 'warn' },
+      { icon: '🌦️', text: 'BOM: 70% chance of rain across the day (0–4 mm), storms possible in the afternoon. Any thunderstorm nearby: stop at once (5.13.1)', level: 'warn' },
     ],
   },
 ];
